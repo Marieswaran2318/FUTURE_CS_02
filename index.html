@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard - Email Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>🛡 PhishGuard</h2>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#detector">Email Detector</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Phishing Email Detection System</h1>
+        <p>
+            Protect yourself from phishing attacks.
+            Analyze suspicious emails and understand potential threats.
+        </p>
+        <a href="#detector" class="hero-btn">Analyze Email</a>
+    </section>
+
+    <section class="detector" id="detector">
+        <h2>Email Security Analyzer</h2>
+        <p>Paste your email content below to check for phishing indicators.</p>
+
+        <textarea id="emailInput"
+            placeholder="Paste your email content here..."></textarea>
+
+        <button id="analyzeBtn" onclick="analyzeEmail()">
+            Analyze Email
+        </button>
+
+        <div id="result" class="result">
+            <h3>Analysis Result</h3>
+            <p>Your result will appear here.</p>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About PhishGuard</h2>
+        <p>
+            PhishGuard is an educational cybersecurity project
+            designed to identify common phishing email indicators
+            and promote email security awareness.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 PhishGuard | Cyber Security Project</p>
+        <p>Future Interns - Task 2</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
